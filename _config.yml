@@ -1,64 +1,29 @@
 title: Yuhang Yang (Casper)
-# tagline: Two roads diverged in woods, I took the one less traveled by.
 description: Two roads diverged in woods, I took the one less traveled by.
-#Comment out url when working locally to resolve base urls correctly
+# Comment out url when working locally to resolve base urls correctly
 url: https://yyvhang.github.io
 
 # Owner/author information
 owner:
   name: Yuhang Yang (Casper)
   avatar: self_new.png
-#  bio:
   email: yyuhang@mail.ustc.edu.cn
-  # Social networking links are used in author-bio sidebar. Update and remove as you like.
   twitter: YuHang__Yang
-  # facebook: caihanlin2002
   github: yyvhang
-  #linkedin: hanlin-cai-07b53b23b
   scholar: https://scholar.google.com.hk/citations?user=x3aClGEAAAAJ&hl=zh-CN
-  # instagram: lancecai2002
-  # lastfm:
-  # tumblr:
-  # For Google Authorship https://plus.google.com/authorship
-  # google_plus:
-
-# Analytics and webmaster tools stuff goes here
-# https://search.google.com/search-console/ownership
-google_verify: "SkiyuGpJOKT74vv5GmXLvYXXDkXy4v8VWPtbelYz3Hs"
-
-# https://ssl.bing.com/webmaster/configure/verify/ownership Option 2 content= goes here
-# bing_verify: ""
 
 # Links to include in top navigation
 # For external links add external: true
 links:
   - title: About Me
     url: /
-  # - title: Resume
-  #   url: /file/Resume-HanlinCAI.pdf
   - title: Publications
     url: /publications/
-  # - title: Projects
-  #   url: /projects/
-  # - title: Awards
-  #   url: /awards/
-  # - title: Hobbies
-  #   url: /hobbies/
-  # - title: Blogs
-  #   url: /blogs/
 
-# http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 timezone: China/Beijing
 future: true
 highlighter: rouge
-# markdown: kramdown
-# markdown: redcarpet
-# pygments: true
-
-
-# https://github.com/mojombo/jekyll/wiki/Permalinks
-permalink:   /:categories/:title
-
+permalink: /:categories/:title
 
 kramdown:
   auto_ids: true
@@ -67,21 +32,5 @@ kramdown:
   toc_levels: 1..6
   enable_coderay: false
 
-  # coderay:
-  #   coderay_line_numbers:
-  #   coderay_line_numbers_start: 1
-  #   coderay_tab_width: 4
-  #   coderay_bold_every: 10
-  #   coderay_css: class
-
-
-# disqus settings:
-disqus:
-  shortname: lancecai
-
 include: [".htaccess"]
-exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "minimal-mistakes.sublime-project", "minimal-mistakes.sublime-workspace"]
-
-
-# Latest update in 2023/05/01 by Hanlin Cai.
-# URL: https://caihanlin.com/
+exclude: ["README.md", "LICENSE"]

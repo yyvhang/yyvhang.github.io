@@ -5,13 +5,13 @@ allow_html: true
 
 # About Me
 
-I'm a PHD student at University of Science and Technology of China (USTC), advised by [Yang Cao](https://scholar.google.com.hk/citations?hl=zh-CN&user=K7rTHNcAAAAJ) and Prof. [Zheng-Jun Zha](https://scholar.google.com.hk/citations?user=gDnBC1gAAAAJ&hl=zh-CN). <font color='red'>Graduating in 2027 and entering the job market in 2026. Open to opportunities and connections.</font>
+I'm a PHD student at University of Science and Technology of China (USTC), advised by [Yang Cao](https://scholar.google.com.hk/citations?hl=zh-CN&user=K7rTHNcAAAAJ) and Prof. [Zheng-Jun Zha](https://scholar.google.com.hk/citations?user=gDnBC1gAAAAJ&hl=zh-CN).
 <br>
 
 ---
 
 ## Research Interests
-- Human-centric generation, understanding; Video Generation
+- Multi-model generation
 <br>
 
 ---
@@ -31,10 +31,10 @@ I'm a PHD student at University of Science and Technology of China (USTC), advis
 
 <br>
 
-## Internships
-- 2026.04-Now: Alibaba Token Foundry (Ali Star), China
-- 2025.03-2026.04: Anuttacon, USA
-- 2024.09-2025.03: Shanghai AI Lab, China
+## Experiences
+- 2026.04-Now: Alibaba Token Foundry (Ali Star), China, working with [Xinlong Wang](https://www.xloong.wang/)
+- 2025.03-2026.04: Anuttacon, USA, working with [Xin Tong](https://scholar.google.com.hk/citations?user=P91a-UQAAAAJ&hl=zh-CN) and [Ailing Zeng](https://ailingzeng.site/)
+- 2024.09-2025.03: Shanghai AI Lab, China, working with [Junting Dong](https://jtdong.com/)
 
 <br>
 
